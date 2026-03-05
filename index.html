@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>904 E Edenton St, Raleigh, NC — For Rent | Home Gurus</title>
+  <meta name="description" content="Delightful 3 bed, 2 bath bungalow near downtown Raleigh, Campbell Law School, and Peace University. Family-owned, family-run. $2,500/mo. Call Home Gurus: 919-696-3682." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#121924;
+      --muted:#9fb0c7;
+      --text:#eef3fb;
+      --accent:#f4c542;
+      --accent2:#7dd3fc;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 18px 50px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1100px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background:
+        radial-gradient(1200px 700px at 15% 10%, rgba(125,211,252,.18), transparent 60%),
+        radial-gradient(900px 500px at 85% 5%, rgba(244,197,66,.16), transparent 55%),
+        radial-gradient(800px 600px at 60% 95%, rgba(125,211,252,.10), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 60px}
+    .pill{
+      display:inline-flex; gap:10px; align-items:center;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      padding:8px 12px; border-radius:999px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    header{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+      margin-top:14px;
+    }
+    .hero{
+      border:1px solid var(--border);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border-radius:var(--radius);
+      overflow:hidden;
+      box-shadow: var(--shadow);
+      position:relative;
+      min-height:420px;
+    }
+    .hero img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+      filter:saturate(1.04) contrast(1.05);
+      transform: scale(1.01);
+    }
+    .hero::after{
+      content:"";
+      position:absolute; inset:0;
+      background:linear-gradient(90deg, rgba(11,15,20,.88) 0%, rgba(11,15,20,.40) 45%, rgba(11,15,20,.05) 70%, rgba(11,15,20,0) 100%);
+      pointer-events:none;
+    }
+    .heroText{
+      position:absolute; inset:0;
+      padding:22px;
+      display:flex; flex-direction:column; justify-content:flex-end;
+      gap:10px;
+    }
+    h1{margin:0; font-size:36px; line-height:1.12; letter-spacing:.2px}
+    .sub{color:var(--muted); margin:0; font-size:15px}
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:8px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:12px 14px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.05);
+      text-decoration:none;
+      font-weight:600;
+      box-shadow: 0 10px 30px rgba(0,0,0,.20);
+      transition:transform .12s ease, background .12s ease, border-color .12s ease;
+    }
+    .btn:hover{transform:translateY(-1px); background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.16)}
+    .btn.primary{
+      background:linear-gradient(180deg, rgba(244,197,66,.95), rgba(244,197,66,.78));
+      border-color:rgba(244,197,66,.55);
+      color:#0b0f14;
+    }
+    .btn.primary:hover{background:linear-gradient(180deg, rgba(244,197,66,1), rgba(244,197,66,.86))}
+    .card{
+      border:1px solid var(--border);
+      background:rgba(18,25,36,.72);
+      border-radius:var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+      display:flex; flex-direction:column; gap:14px;
+    }
+    .price{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      padding-bottom:10px; border-bottom:1px solid var(--border);
+    }
+    .price strong{font-size:30px}
+    .price span{color:var(--muted); font-size:13px}
+    .tagRow{display:flex; flex-wrap:wrap; gap:8px}
+    .tag{
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size:12.5px;
+    }
+    .section{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:18px;
+      align-items:start;
+    }
+    .section h2{margin:0 0 10px 0; font-size:20px}
+    ul{margin:8px 0 0 18px; color:var(--muted)}
+    li{margin:6px 0}
+    .fine{color:var(--muted); font-size:12.5px}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:12px;
+    }
+    .gallery{
+      margin-top:18px;
+      border:1px solid var(--border);
+      background:rgba(18,25,36,.60);
+      border-radius:var(--radius);
+      padding:14px;
+      box-shadow: var(--shadow);
+    }
+    .galleryHeader{
+      display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      margin-bottom:12px;
+    }
+    .galleryHeader h2{margin:0; font-size:20px}
+    .controls{display:flex; gap:8px}
+    .iconBtn{
+      width:40px; height:40px; border-radius:12px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.05);
+      color:var(--text);
+      cursor:pointer;
+      display:grid; place-items:center;
+      transition:transform .12s ease, background .12s ease;
+    }
+    .iconBtn:hover{transform:translateY(-1px); background:rgba(255,255,255,.08)}
+    .carousel{
+      position:relative;
+      overflow:hidden;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background:#0b0f14;
+      height:420px;
+    }
+    .carousel img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    .caption{
+      position:absolute; left:12px; bottom:12px;
+      padding:8px 10px;
+      border-radius:999px;
+      background:rgba(11,15,20,.72);
+      border:1px solid rgba(255,255,255,.12);
+      color:var(--muted);
+      font-size:12.5px;
+      backdrop-filter: blur(8px);
+    }
+    .thumbs{
+      margin-top:12px;
+      display:grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap:10px;
+    }
+    .thumbs button{
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      border-radius:12px;
+      padding:0;
+      overflow:hidden;
+      cursor:pointer;
+      aspect-ratio: 4/3;
+      transition: transform .10s ease, border-color .10s ease, opacity .10s ease;
+      opacity:.85;
+    }
+    .thumbs button:hover{transform:translateY(-1px); opacity:1}
+    .thumbs button.active{border-color:rgba(244,197,66,.65); opacity:1}
+    .thumbs img{width:100%; height:100%; object-fit:cover; display:block}
+    .footer{
+      margin-top:26px;
+      border-top:1px solid var(--border);
+      padding-top:18px;
+      display:flex; gap:12px; justify-content:space-between; flex-wrap:wrap;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .twoCol{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+    }
+    .notice{
+      border:1px solid rgba(244,197,66,.40);
+      background:rgba(244,197,66,.10);
+      border-radius:14px;
+      padding:12px 12px;
+      color:#ffe9a9;
+      font-size:13px;
+    }
+    @media (max-width: 920px){
+      header{grid-template-columns: 1fr; }
+      .hero{min-height:380px}
+      .section{grid-template-columns: 1fr}
+      .thumbs{grid-template-columns: repeat(3, 1fr)}
+      h1{font-size:30px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="pill" aria-label="Family owned banner">
+      <span>🏡</span>
+      <span><strong style="color:var(--text); font-weight:700;">Family-owned • Family-run</strong> rental by Home Gurus LLC</span>
+    </div>
+
+    <header>
+      <!-- HERO IMAGE -->
+      <div class="hero" role="img" aria-label="Front exterior of 904 E Edenton St, Raleigh">
+        <!-- Update filenames if needed -->
+        <img src="Front.webp" alt="Front exterior view of 904 E Edenton St, Raleigh, NC" />
+        <div class="heroText">
+          <h1>904 E Edenton St<br/>Raleigh, NC 27601</h1>
+          <p class="sub">Delightful 3 bed, 2 bath bungalow — an easy walk to downtown, Campbell Law, and Peace University.</p>
+          <div class="ctaRow">
+            <a class="btn primary" href="tel:9196963682">Call Home Gurus: 919-696-3682</a>
+            <a class="btn" href="#apply">Request a Showing</a>
+            <a class="btn" href="#gallery">View Photos</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUMMARY CARD -->
+      <aside class="card">
+        <div class="price">
+          <div>
+            <strong>$2,500</strong>
+            <span>/ month</span>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-weight:700; color:var(--text)">Available: Flexible</div>
+            <div class="fine">No utilities included • No smoking • Not pet friendly</div>
+          </div>
+        </div>
+
+        <div class="tagRow" aria-label="Key facts">
+          <span class="tag">3 Bedrooms</span>
+          <span class="tag">2 Bathrooms</span>
+          <span class="tag">Hardwood Floors</span>
+          <span class="tag">Granite Counters</span>
+          <span class="tag">Central Air/Heat</span>
+          <span class="tag">Washer/Dryer</span>
+          <span class="tag">Dishwasher</span>
+          <span class="tag">Fenced Backyard + Hammock</span>
+          <span class="tag">Driveway + Street Parking</span>
+          <span class="tag">1 block to bus stop</span>
+        </div>
+
+        <div class="notice">
+          <strong>Move-in terms:</strong> $2,700 security deposit + last month’s rent due at signing.
+        </div>
+
+        <div>
+          <div style="font-weight:800; margin-bottom:6px;">Ideal for</div>
+          <ul>
+            <li>Families seeking a walkable downtown lifestyle</li>
+            <li>Graduate students / professionals near Campbell Law & Peace</li>
+            <li>Business/short-term stays (inquire for availability)</li>
+          </ul>
+          <p class="fine" style="margin-top:10px;">
+            Interested in short-term/Airbnb-style stays? Call to discuss permitted terms and availability.
+          </p>
+        </div>
+      </aside>
+    </header>
+
+    <section class="section" aria-label="Property details">
+      <div class="card">
+        <h2>About the Home</h2>
+        <p style="margin:0; color:var(--muted);">
+          Delightful 3 bed, 2 bath bungalow located an easy walk from the center of downtown, Campbell Law School,
+          and Peace University. Hardwood throughout, granite counters, central air/heat, dishwasher, washer/dryer,
+          and convenient storage (shed may be included). Enjoy a fenced backyard with a hammock, plus driveway and
+          street parking.
+        </p>
+        <div class="fine">
+          <strong style="color:var(--text)">Please note:</strong> No utilities included. Not pet friendly. No smoking.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Location Highlights</h2>
+        <ul>
+          <li>Walkable to downtown Raleigh</li>
+          <li>Close to Campbell Law School & Peace University</li>
+          <li>One block from a bus stop</li>
+          <li>Quiet bungalow feel with city convenience</li>
+        </ul>
+        <p class="fine">
+          Address: <strong style="color:var(--text)">904 E Edenton St, Raleigh, NC 27601</strong>
+        </p>
+        <div class="ctaRow" style="margin-top:6px;">
+          <!-- You can replace this link with a Google Maps short link if you want -->
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=904+E+Edenton+St+Raleigh+NC+27601" target="_blank" rel="noopener">Open in Maps</a>
+          <a class="btn" href="https://www.zillow.com/homedetails/904-E-Edenton-St-Raleigh-NC-27601/6375960_zpid/" target="_blank" rel="noopener">View Zillow Listing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery" aria-label="Photo gallery">
+      <div class="galleryHeader">
+        <h2>Photo Gallery</h2>
+        <div class="controls">
+          <button class="iconBtn" type="button" id="prevBtn" aria-label="Previous photo">◀</button>
+          <button class="iconBtn" type="button" id="nextBtn" aria-label="Next photo">▶</button>
+        </div>
+      </div>
+
+      <div class="carousel" aria-live="polite">
+        <img id="mainImg" src="interior 1.webp" alt="Interior photo" />
+        <div class="caption" id="caption">Living area</div>
+      </div>
+
+      <div class="thumbs" id="thumbs" aria-label="Gallery thumbnails"></div>
+      <p class="fine" style="margin:12px 2px 0 2px;">
+        Tip: Click any thumbnail to jump to that photo.
+      </p>
+    </section>
+
+    <!-- APPLY / CONTACT -->
+    <section id="apply" class="section" aria-label="Contact and inquiry">
+      <div class="card">
+        <h2>Schedule a Showing / Inquire</h2>
+        <p style="margin:0; color:var(--muted);">
+          We’re a family-owned, family-run business and take pride in caring for our homes and tenants.
+          Call or text us to check availability, schedule a showing, or ask about short-term/business stays.
+        </p>
+
+        <div class="ctaRow" style="margin-top:10px;">
+          <a class="btn primary" href="tel:9196963682">Call: 919-696-3682</a>
+          <a class="btn" href="sms:9196963682">Text: 919-696-3682</a>
+        </div>
+
+        <div class="fine" style="margin-top:10px;">
+          <strong style="color:var(--text)">Move-in requirements:</strong> $2,700 security deposit and last month’s rent required at signing.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Quick Facts</h2>
+        <div class="twoCol">
+          <div>
+            <div style="font-weight:800;">Rent</div>
+            <div class="fine">$2,500/month</div>
+          </div>
+          <div>
+            <div style="font-weight:800;">Security Deposit</div>
+            <div class="fine">$2,700</div>
+          </div>
+          <div>
+            <div style="font-weight:800;">Utilities</div>
+            <div class="fine">Not included</div>
+          </div>
+          <div>
+            <div style="font-weight:800;">Pets</div>
+            <div class="fine">Not pet friendly</div>
+          </div>
+          <div>
+            <div style="font-weight:800;">Smoking</div>
+            <div class="fine">No smoking</div>
+          </div>
+          <div>
+            <div style="font-weight:800;">Availability</div>
+            <div class="fine">Flexible (call/text)</div>
+          </div>
+        </div>
+        <p class="fine" style="margin-top:10px;">
+          Please contact <strong style="color:var(--text)">Home Gurus</strong> at <strong style="color:var(--text)">919-696-3682</strong> to learn more.
+        </p>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div>© <span id="year"></span> Home Gurus LLC • 904 E Edenton St Rental</div>
+      <div class="fine">This page is for informational purposes only and does not constitute an offer to lease. Terms subject to change.</div>
+    </div>
+  </div>
+
+  <script>
+    // ---- Simple gallery setup ----
+    const photos = [
+      { src: "Front.webp", caption: "Front exterior" },
+      { src: "interior 1.webp", caption: "Living area" },
+      { src: "interior 2.webp", caption: "Kitchen" },
+      { src: "interior 4.webp", caption: "Kitchen angle" },
+      { src: "interior 5.webp", caption: "Kitchen + island" },
+      { src: "interior 6.webp", caption: "Open living space" },
+      { src: "interior 7.webp", caption: "Living/entry" },
+      { src: "interior 9.webp", caption: "Bedroom / flex space" }
+      // If you want to include your family photo on the site, add it here too:
+      // { src: "IMG_0730[1].jpg", caption: "Family-owned & family-run" }
+    ];
+
+    const mainImg = document.getElementById("mainImg");
+    const caption = document.getElementById("caption");
+    const thumbs = document.getElementById("thumbs");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    let idx = 1; // start on interior 1
+
+    function renderThumbs() {
+      thumbs.innerHTML = "";
+      photos.forEach((p, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.setAttribute("aria-label", "View photo: " + p.caption);
+        btn.className = i === idx ? "active" : "";
+        const img = document.createElement("img");
+        img.src = p.src;
+        img.alt = p.caption;
+        btn.appendChild(img);
+        btn.addEventListener("click", () => setIndex(i));
+        thumbs.appendChild(btn);
+      });
+    }
+
+    function setIndex(newIdx) {
+      idx = (newIdx + photos.length) % photos.length;
+      mainImg.src = photos[idx].src;
+      mainImg.alt = photos[idx].caption;
+      caption.textContent = photos[idx].caption;
+      renderThumbs();
+    }
+
+    prevBtn.addEventListener("click", () => setIndex(idx - 1));
+    nextBtn.addEventListener("click", () => setIndex(idx + 1));
+
+    // Keyboard support
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") setIndex(idx - 1);
+      if (e.key === "ArrowRight") setIndex(idx + 1);
+    });
+
+    // Set footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Initial load
+    setIndex(idx);
+  </script>
+</body>
+</html>
